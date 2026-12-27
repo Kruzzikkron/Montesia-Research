@@ -1,0 +1,13 @@
+{
+  "itemGroup.montesiaresearch": "Example Mod Tab",
+  "block.montesiaresearch.example_block": "Example Block",
+  "item.montesiaresearch.example_item": "Example Item",
+
+  "montesiaresearch.configuration.title": "Example Mod Configs",
+  "montesiaresearch.configuration.section.montesiaresearch.common.toml": "Example Mod Configs",
+  "montesiaresearch.configuration.section.montesiaresearch.common.toml.title": "Example Mod Configs",
+  "montesiaresearch.configuration.items": "Item List",
+  "montesiaresearch.configuration.logDirtBlock": "Log Dirt Block",
+  "montesiaresearch.configuration.magicNumberIntroduction": "Magic Number Text",
+  "montesiaresearch.configuration.magicNumber": "Magic Number"
+}
